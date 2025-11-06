@@ -1,0 +1,14 @@
+<div class="first-component">
+  <div class="input-group">
+    <input type="number" [(ngModel)]="num1" placeholder="Enter first number" />
+    <input type="number" [(ngModel)]="num2" placeholder="Enter second number" />
+  </div>
+
+  <div class="button-group">
+    <button (click)="calculate('+')">Add</button>
+    <button (click)="calculate('-')">Subtract</button>
+    <button (click)="calculate('*')">Multiply</button>
+    <button (click)="calculate('/')">Divide</button>
+  </div>
+  
+</div>

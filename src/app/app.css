@@ -1,0 +1,25 @@
+.app-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0c2d0f, #1b4d1f);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculator-card {
+  background-color: #ffffff;
+  color: #0c2d0f;
+  border-radius: 18px;
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.2);
+  padding: 32px 40px;
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+}
+
+.calculator-card h1 {
+  margin-bottom: 24px;
+  font-size: 28px;
+  color: #0c2d0f;
+}

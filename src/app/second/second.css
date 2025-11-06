@@ -1,0 +1,17 @@
+.second-component {
+  margin-top: 28px;
+  padding: 24px;
+  background-color: rgba(12, 45, 15, 0.08);
+  border-radius: 14px;
+}
+
+.second-component h2 {
+  margin-bottom: 12px;
+  color: #0c2d0f;
+}
+
+.second-component p {
+  font-size: 18px;
+  font-weight: 500;
+  color: #0c2d0f;
+}
